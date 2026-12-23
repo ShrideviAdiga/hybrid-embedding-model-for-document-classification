@@ -1,0 +1,158 @@
+[
+  {"id": "en_sp_1", "lang": "en", "label": "sports", "text": "The strikers pressed high during the second half and forced two brilliant saves from the goalkeeper before netting a late equalizer in front of 60,000 fans inside the arena."},
+  {"id": "en_sp_2", "lang": "en", "label": "sports", "text": "Her backhand winner down the line clinched the straight-sets triumph on grass, earning her a spot in the Wimbledon semifinals and boosting her ranking ahead of the upcoming Grand Slam."},
+  {"id": "en_sp_3", "lang": "en", "label": "sports", "text": "Pacers claimed six wickets on a seaming track as the visitors collapsed for 142 runs, sealing an emphatic innings victory and an unassailable lead in the five-test series."},
+  {"id": "en_sp_4", "lang": "en", "label": "sports", "text": "After recovering from a hamstring tear, the sprinter clocked a blistering 100-meter dash during trials and secured qualification for next summer's international athletics meet."},
+  {"id": "en_sp_5", "lang": "en", "label": "sports", "text": "With the shot clock winding down, the point guard drilled a deep three-pointer over two defenders to put his franchise ahead by a single basket in overtime."},
+  {"id": "en_sp_6", "lang": "en", "label": "sports", "text": "The young midfielder signed a four-year contract with the club after scoring fourteen goals and providing eleven assists during his breakthrough European league campaign."},
+  {"id": "en_sp_7", "lang": "en", "label": "sports", "text": "Swimmers shattered three national records at the aquatic center, while the relay squad posted their fastest split times since winning bronze four years ago."},
+  {"id": "en_sp_8", "lang": "en", "label": "sports", "text": "The heavyweight boxer landed a decisive uppercut in the ninth round, prompting the referee to stop the bout and declare him the undisputed division titleholder."},
+  {"id": "en_sp_9", "lang": "en", "label": "sports", "text": "Despite a tough court surface and a grueling five-set rally, the top seed served twelve aces to close out the match and advance in the tournament."},
+  {"id": "en_sp_10", "lang": "en", "label": "sports", "text": "The raiders scored crucial bonus points in the second half of the kabaddi final, defending the tackle line to lift the championship trophy."},
+
+  {"id": "en_po_1", "lang": "en", "label": "politics", "text": "Lawmakers passed the bipartisan infrastructure bill after marathon floor debates, sending the measure to the upper chamber for final ratification before the presidential signature."},
+  {"id": "en_po_2", "lang": "en", "label": "politics", "text": "Turnout surged past seventy percent across rural constituencies as citizens lined up at polling booths to elect representatives to the state legislative assembly."},
+  {"id": "en_po_3", "lang": "en", "label": "politics", "text": "The foreign envoy met senior officials to negotiate a bilateral ceasefire agreement and ease trade restrictions imposed following years of regional border tensions."},
+  {"id": "en_po_4", "lang": "en", "label": "politics", "text": "A five-judge constitutional bench struck down the controversial executive decree, ruling that sweeping surveillance powers violated fundamental civil rights guaranteed to citizens."},
+  {"id": "en_po_5", "lang": "en", "label": "politics", "text": "Coalition partners unveiled their joint manifesto promising rural employment guarantees, judicial reforms, and transparent campaign finance disclosures ahead of the midterms."},
+  {"id": "en_po_6", "lang": "en", "label": "politics", "text": "Opposition senators demanded a formal inquiry into alleged procurement irregularities inside the defense department and tabled a no-confidence motion against the ruling cabinet."},
+  {"id": "en_po_7", "lang": "en", "label": "politics", "text": "The prime minister addressed world leaders at the diplomatic summit, urging stronger multilateral commitments to uphold international treaties and protect human rights."},
+  {"id": "en_po_8", "lang": "en", "label": "politics", "text": "Municipal councillors clashed over zoning bylaws during the heated city hall session, delaying approval of the mayor's proposed urban transit ordinance."},
+  {"id": "en_po_9", "lang": "en", "label": "politics", "text": "Activists staged a peaceful rally outside the parliament building demanding electoral amendments and independent oversight of campaign donations."},
+  {"id": "en_po_10", "lang": "en", "label": "politics", "text": "The Supreme Court issued a landmark verdict clarifying the separation of powers between elected governors and the federal legislature."},
+
+  {"id": "en_te_1", "lang": "en", "label": "technology", "text": "Engineers deployed a distributed container cluster running automated CI/CD pipelines to cut microservice response latency in half while supporting peak concurrent API requests."},
+  {"id": "en_te_2", "lang": "en", "label": "technology", "text": "The latest transformer architecture achieves superior accuracy on multilingual summarization benchmarks while requiring significantly less GPU memory during quantized inference."},
+  {"id": "en_te_3", "lang": "en", "label": "technology", "text": "Security researchers disclosed a zero-day remote execution flaw in an open-source SSH daemon, urging administrators to rotate cryptographic keys and install the urgent patch."},
+  {"id": "en_te_4", "lang": "en", "label": "technology", "text": "Migrating the legacy relational schema to a partitioned Postgres instance eliminated slow table scans and reduced complex analytical query durations from minutes to milliseconds."},
+  {"id": "en_te_5", "lang": "en", "label": "technology", "text": "The semiconductor foundry unveiled a 2-nanometer fabrication node designed to double transistor density and lower thermal throttling inside flagship mobile processors."},
+  {"id": "en_te_6", "lang": "en", "label": "technology", "text": "Developers refactored the React frontend and TypeScript backend services to eliminate race conditions, improve accessibility compliance, and automate end-to-end regression testing."},
+  {"id": "en_te_7", "lang": "en", "label": "technology", "text": "Attackers leveraged credential-stuffing scripts and spoofed emails to steal administrator tokens, underscoring the urgency of hardware-backed multi-factor authentication and zero-trust firewalls."},
+  {"id": "en_te_8", "lang": "en", "label": "technology", "text": "The autonomous drone uses onboard lidar sensors, SLAM mapping algorithms, and edge inference chips to navigate indoor warehouses without relying on GPS signals."},
+  {"id": "en_te_9", "lang": "en", "label": "technology", "text": "Using Python scripts, Docker containers, and Kubernetes orchestration, the data engineering team built a fault-tolerant ETL pipeline processing terabytes of streaming logs."},
+  {"id": "en_te_10", "lang": "en", "label": "technology", "text": "New fiber-optic submarine cables and low-earth-orbit satellites will expand high-bandwidth broadband connectivity to remote islands with reduced packet loss."},
+
+  {"id": "en_bu_1", "lang": "en", "label": "business", "text": "Higher wholesale input expenses compressed operating margins in the fourth quarter, prompting management to revise full-year EBITDA guidance downward for institutional investors."},
+  {"id": "en_bu_2", "lang": "en", "label": "business", "text": "The central bank left benchmark borrowing rates unchanged for a third consecutive meeting, citing sticky core inflation and resilient consumer retail spending."},
+  {"id": "en_bu_3", "lang": "en", "label": "business", "text": "Shareholders approved the $4.2 billion buyout deal, creating a combined logistics powerhouse with broader freight capacity across Southeast Asian export corridors."},
+  {"id": "en_bu_4", "lang": "en", "label": "business", "text": "Strong demand for household appliances lifted gross sales by eighteen percent year-over-year, while disciplined inventory turnover generated record free cash flow."},
+  {"id": "en_bu_5", "lang": "en", "label": "business", "text": "The regional lender expanded its commercial mortgage portfolio while setting aside extra loan-loss provisions to cushion potential defaults from small-enterprise borrowers."},
+  {"id": "en_bu_6", "lang": "en", "label": "business", "text": "Before ringing the bell for its initial public offering, the retailer revised its prospectus valuation range upward following oversubscribed roadshow demand from mutual funds."},
+  {"id": "en_bu_7", "lang": "en", "label": "business", "text": "An unexpected sales pitch from a rival distributor forced the wholesaler to cut unit pricing, offer loyalty rebates, and renegotiate annual procurement contracts."},
+  {"id": "en_bu_8", "lang": "en", "label": "business", "text": "Auditors verified the consolidated balance sheet and income statement, confirming full compliance with corporate tax obligations and dividend distribution schedules."},
+  {"id": "en_bu_9", "lang": "en", "label": "business", "text": "Equity benchmarks rallied after GDP figures beat economist forecasts, boosting investor appetite for mid-cap manufacturing stocks and corporate bonds."},
+  {"id": "en_bu_10", "lang": "en", "label": "business", "text": "The conglomerate appointed a new chief executive to streamline unprofitable subsidiaries, protect market share, and accelerate international franchise expansion."},
+
+  {"id": "en_he_1", "lang": "en", "label": "health", "text": "Oncologists observed significantly improved five-year remission rates among patients receiving targeted immunotherapy alongside standard chemotherapy regimens in the multicenter trial."},
+  {"id": "en_he_2", "lang": "en", "label": "health", "text": "Pediatricians advised parents to monitor persistent wheezing, high fever, and dehydration closely as seasonal respiratory infections filled emergency wards across the city."},
+  {"id": "en_he_3", "lang": "en", "label": "health", "text": "Elevated LDL cholesterol and chronic sodium intake accelerate arterial plaque buildup, raising long-term risks for ischemic stroke and congestive heart failure."},
+  {"id": "en_he_4", "lang": "en", "label": "health", "text": "Surgeons completed a minimally invasive laparoscopic procedure to remove the gallbladder, discharging the recovering patient with oral antibiotics and follow-up blood panel orders."},
+  {"id": "en_he_5", "lang": "en", "label": "health", "text": "Psychologists reported that structured cognitive behavioral therapy combined with consistent sleep hygiene markedly reduces generalized anxiety symptoms and prevents depressive relapse."},
+  {"id": "en_he_6", "lang": "en", "label": "health", "text": "Regular blood glucose screening and a balanced diet low in refined carbohydrates help newly diagnosed adults control insulin resistance without severe complications."},
+  {"id": "en_he_7", "lang": "en", "label": "health", "text": "Radiologists reviewed the chest CT scan and ultrasound imaging to rule out pulmonary embolism before transferring the patient to the intensive care unit."},
+  {"id": "en_he_8", "lang": "en", "label": "health", "text": "Epidemiologists traced the localized dengue outbreak to stagnant rainwater breeding sites, launching urgent vector-control spraying and community hydration clinics."},
+  {"id": "en_he_9", "lang": "en", "label": "health", "text": "After an unexpected knee injury during hiking, physical rehabilitation and anti-inflammatory medication restored full joint mobility over six weeks."},
+  {"id": "en_he_10", "lang": "en", "label": "health", "text": "Clinical pharmacists updated dosage guidelines for elderly patients taking blood-thinning prescriptions to minimize dangerous drug-interaction side effects."},
+
+  {"id": "en_ge_1", "lang": "en", "label": "general", "text": "Preheat the oven to 190 degrees Celsius, whisk flour, cocoa powder, and brown sugar in a large bowl, then fold in melted butter and chopped walnuts before baking for twenty-five minutes."},
+  {"id": "en_ge_2", "lang": "en", "label": "general", "text": "Morning mist lingered over the misty pine valley as hikers packed thermos flasks, wool sweaters, and folding maps for the scenic ridge trail leading to the waterfall."},
+  {"id": "en_ge_3", "lang": "en", "label": "general", "text": "I arranged six wooden chairs around the oak dining table, placed fresh apples and oranges inside the ceramic bowl, and invited neighbors over for a quiet birthday party."},
+  {"id": "en_ge_4", "lang": "en", "label": "general", "text": "Light monsoon showers are forecast across the coastal belt tomorrow afternoon with gentle westerly breezes, humid evenings, and partly cloudy skies expected through Sunday."},
+  {"id": "en_ge_5", "lang": "en", "label": "general", "text": "The novel weaves together three generations of correspondence, capturing quiet nostalgia, family secrets, and the changing architecture of an old port town during the 1960s."},
+  {"id": "en_ge_6", "lang": "en", "label": "general", "text": "Water your basil and rosemary seedlings lightly every morning, keep the clay pots near a sunny windowsill, and pinch off flowering tips so the leaves stay tender and fragrant."},
+  {"id": "en_ge_7", "lang": "en", "label": "general", "text": "The cricket player won the championship after a thrilling match at the stadium. Meanwhile, the software algorithm uses machine learning neural networks on cloud servers to process big data."},
+  {"id": "en_ge_8", "lang": "en", "label": "general", "text": "We boarded the overnight sleeper train from Mysore to Chennai, shared homemade tamarind rice with friendly passengers, and watched the sunrise glow over palm-fringed fields."},
+  {"id": "en_ge_9", "lang": "en", "label": "general", "text": "Please remember to pick up fresh tomatoes, coriander leaves, wholewheat bread, and coffee beans on your way home from the stationery shop before seven o'clock."},
+  {"id": "en_ge_10", "lang": "en", "label": "general", "text": "The classical violinist performed two haunting ragas in the dimly lit heritage hall, earning a hushed stillness followed by warm applause from listeners across the balcony."},
+
+  {"id": "hi_sp_1", "lang": "hi", "label": "sports", "text": "तेज गेंदबाजों ने शुरुआती ओवरों में लगातार तीन विकेट लेकर विपक्षी टीम को बैकफुट पर धकेल दिया। कप्तान की शानदार अर्धशतकीय पारी और बेहतरीन क्षेत्ररक्षण की बदौलत भारत ने यह एकदिवसीय मुकाबला जीत लिया।"},
+  {"id": "hi_sp_2", "lang": "hi", "label": "sports", "text": "एशियाई खेलों की 400 मीटर दौड़ में भारतीय धावक ने नया राष्ट्रीय रिकॉर्ड बनाते हुए स्वर्ण पदक हासिल किया। कोच ने इस सफलता का श्रेय पिछले एक साल की कठिन प्रशिक्षण मेहनत को दिया।"},
+  {"id": "hi_sp_3", "lang": "hi", "label": "sports", "text": "प्रो कबड्डी लीग के रोमांचक सेमीफाइनल मुकाबले में रेडर ने आखिरी मिनट में सुपर रेड लगाकर अपनी टीम को फाइनल में पहुंचा दिया। स्टेडियम में मौजूद दर्शकों ने खड़े होकर तालियां बजाईं।"},
+
+  {"id": "hi_po_1", "lang": "hi", "label": "politics", "text": "संसद के शीतकालीन सत्र में विपक्ष ने नए विधेयक पर जोरदार बहस की और संशोधन की मांग उठाई। गृह मंत्री ने आश्वासन दिया कि सरकार सभी राजनीतिक दलों के सुझावों पर गंभीरता से विचार करेगी।"},
+  {"id": "hi_po_2", "lang": "hi", "label": "politics", "text": "चुनाव आयोग ने आगामी विधानसभा चुनावों की तारीखों की घोषणा कर दी है। सभी मतदाताओं से निर्भीक होकर मतदान करने की अपील की गई है और विभिन्न पार्टियों ने अपने घोषणापत्र जारी किए हैं।"},
+  {"id": "hi_po_3", "lang": "hi", "label": "politics", "text": "सुप्रीम कोर्ट के न्यायाधीशों की पीठ ने संविधान के अनुच्छेदों की व्याख्या करते हुए राज्य सरकार के उस फैसले को रद्द कर दिया जिसे लेकर याचिका दायर की गई थी।"},
+
+  {"id": "hi_te_1", "lang": "hi", "label": "technology", "text": "भारतीय स्टार्टअप ने कृत्रिम बुद्धिमत्ता और मशीन लर्निंग पर आधारित एक नया सॉफ्टवेयर प्लेटफॉर्म लॉन्च किया है। यह क्लाउड सर्वर पर बड़ी मात्रा में डेटा का तेजी से विश्लेषण करता है।"},
+  {"id": "hi_te_2", "lang": "hi", "label": "technology", "text": "साइबर सुरक्षा विशेषज्ञों ने स्मार्टफोन उपयोगकर्ताओं को फिशिंग लिंक और डेटा उल्लंघन के खतरों से सावधान किया है। नियमित सॉफ्टवेयर अपडेट और मजबूत पासवर्ड अपनाने की सलाह दी गई है।"},
+  {"id": "hi_te_3", "lang": "hi", "label": "technology", "text": "देश में 5जी नेटवर्क और सेमीकंडक्टर चिप निर्माण को बढ़ावा देने के लिए इंजीनियरों की नई टीम आधुनिक प्रोसेसर और एल्गोरिदम विकसित कर रही है।"},
+
+  {"id": "hi_bu_1", "lang": "hi", "label": "business", "text": "तिमाही नतीजों में कंपनी का कुल राजस्व और शुद्ध मुनाफा उम्मीद से अधिक रहा। मजबूत बिक्री और कम ऋण के कारण शेयर बाजार में कंपनी के शेयरों में जोरदार उछाल देखा गया।"},
+  {"id": "hi_bu_2", "lang": "hi", "label": "business", "text": "आरबीआई ने मुद्रास्फीति को नियंत्रित रखने के लिए ब्याज दरों को स्थिर रखने का निर्णय लिया। अर्थशास्त्रियों का मानना है कि इससे निवेश और उपभोक्ता मांग को संतुलित समर्थन मिलेगा।"},
+  {"id": "hi_bu_3", "lang": "hi", "label": "business", "text": "दो प्रमुख बैंकों के विलय और अधिग्रहण की प्रक्रिया पूरी हो गई है। नए निदेशक मंडल ने वित्तीय स्थिरता और निर्यात कारोबार बढ़ाने की रणनीति पेश की है।"},
+
+  {"id": "hi_he_1", "lang": "hi", "label": "health", "text": "बरसात के मौसम में डेंगू और मलेरिया के मरीजों की संख्या अस्पतालों में बढ़ रही है। डॉक्टरों ने तेज बुखार और शरीर दर्द जैसे लक्षण दिखने पर तुरंत रक्त परीक्षण कराने की सलाह दी है।"},
+  {"id": "hi_he_2", "lang": "hi", "label": "health", "text": "मानसिक स्वास्थ्य विशेषज्ञों के अनुसार नियमित योग, ध्यान और संतुलित आहार से चिंता तथा अवसाद के लक्षणों को कम करने में मदद मिलती है। रोगियों को समय पर चिकित्सक से परामर्श लेना चाहिए।"},
+  {"id": "hi_he_3", "lang": "hi", "label": "health", "text": "शहर के प्रमुख अस्पताल में हृदय रोग के मरीजों के लिए नई शल्य चिकित्सा सुविधा शुरू की गई है। सर्जनों ने बताया कि इससे उच्च रक्तचाप और कोलेस्ट्रॉल से पीड़ित लोगों को बेहतर इलाज मिलेगा।"},
+
+  {"id": "hi_ge_1", "lang": "hi", "label": "general", "text": "आज सुबह से आसमान में हल्के बादल छाए हैं और ठंडी हवा चल रही है। शाम को परिवार के साथ छत पर बैठकर गर्म चाय और पकौड़ों का आनंद लेने का मन कर रहा है।"},
+  {"id": "hi_ge_2", "lang": "hi", "label": "general", "text": "गरमागरम दाल तड़का बनाने के लिए पहले तुअर दाल को हल्दी और नमक के साथ उबाल लें। फिर घी में जीरा, लहसुन, प्याज और टमाटर भूनकर ऊपर से हरा धनिया डाल दें।"},
+
+  {"id": "ta_sp_1", "lang": "ta", "label": "sports", "text": "இறுதிப் போட்டியில் இந்திய அணியின் பேட்ஸ்மேன் அபார சதம் விளாசி வெற்றியை உறுதி செய்தார். மைதானத்தில் குழுமியிருந்த ரசிகர்கள் பந்துவீச்சாளர்களின் துல்லியமான ஆட்டத்தையும் கொண்டாடினர்."},
+  {"id": "ta_sp_2", "lang": "ta", "label": "sports", "text": "சர்வதேச தடகள சாம்பியன்ஷிப்பில் தமிழக வீரர் நீளம் தாண்டுதலில் தங்கப் பதக்கம் வென்று புதிய சாதனை படைத்தார். பயிற்சியாளர் இந்த வெற்றிக்கு கடின உழைப்பே காரணம் என்றார்."},
+
+  {"id": "ta_po_1", "lang": "ta", "label": "politics", "text": "தமிழக சட்டசபையில் இன்று புதிய மசோதா தாக்கல் செய்யப்பட்டு எதிர்க்கட்சிகளுடன் நீண்ட விவாதம் நடைபெற்றது. முதலமைச்சர் நலன்புரி திட்டங்கள் மற்றும் தேர்தல் வாக்குறுதிகள் குறித்து விளக்கம் அளித்தார்."},
+  {"id": "ta_po_2", "lang": "ta", "label": "politics", "text": "தேர்தல் ஆணையம் வாக்காளர் பட்டியல் திருத்தப் பணிகளை விரைவுபடுத்தியுள்ளது. கூட்டணி கட்சிகள் தங்கள் பிரச்சாரத்தையும் தேர்தல் அறிக்கையையும் வெளியிடத் தொடங்கியுள்ளன."},
+
+  {"id": "ta_te_1", "lang": "ta", "label": "technology", "text": "சென்னையில் உள்ள மென்பொருள் நிறுவனம் செயற்கை நுண்ணறிவு மற்றும் இயந்திர கற்றல் அடிப்படையிலான புதிய செயலியை உருவாக்கியுள்ளது. இது மேகக்கணிமை தரவுத்தளங்களை பாதுகாப்பாக இயக்குகிறது."},
+  {"id": "ta_te_2", "lang": "ta", "label": "technology", "text": "இணைய பாதுகாப்பு நிபுணர்கள் தரவு திருட்டு மற்றும் இணைய தாக்குதல்களில் இருந்து தப்பிக்க புதிய மென்பொருள் புதுப்பிப்புகளையும் வலுவான கடவுச்சொற்களையும் பயன்படுத்த அறிவுறுத்தியுள்ளனர்."},
+
+  {"id": "ta_bu_1", "lang": "ta", "label": "business", "text": "நிறுவனத்தின் காலாண்டு முடிவுகளில் மொத்த வருவாய் மற்றும் நிகர லாபம் கணிசமாக உயர்ந்துள்ளது. இதையடுத்து பங்குச் சந்தையில் முதலீட்டாளர்களின் ஆர்வம் அதிகரித்துள்ளது."},
+  {"id": "ta_bu_2", "lang": "ta", "label": "business", "text": "பணவீக்கத்தைக் கட்டுப்படுத்த ரிசர்வ் வங்கி வட்டி வீதங்களில் மாற்றம் செய்யவில்லை. இதனால் சில்லறை வணிகம் மற்றும் ஏற்றுமதி வர்த்தகம் சீராக வளரும் என எதிர்பார்க்கப்படுகிறது."},
+
+  {"id": "ta_he_1", "lang": "ta", "label": "health", "text": "அரசு மருத்துவமனையில் நீரிழிவு மற்றும் உயர் இரத்த அழுத்த நோயாளிகளுக்கு சிறப்பு சிகிச்சை முகாம் நடைபெற்றது. மருத்துவர்கள் இரத்த பரிசோதனை செய்து ஊட்டச்சத்து ஆலோசனைகளை வழங்கினர்."},
+  {"id": "ta_he_2", "lang": "ta", "label": "health", "text": "பருவமழை காலத்தில் டெங்கு காய்ச்சல் பரவாமல் தடுக்க பொது சுகாதாரத் துறை தடுப்பூசி மற்றும் விழிப்புணர்வு நடவடிக்கைகளை தீவிரப்படுத்தியுள்ளது. அறிகுறி இருந்தால் உடனே மருத்துவரை அணுகவும்."},
+
+  {"id": "ta_ge_1", "lang": "ta", "label": "general", "text": "காலை வேளையில் இட்லி மற்றும் சூடான சாம்பார் சாப்பிட்டுவிட்டு மெரினா கடற்கரைக்கு நடைபயிற்சி செல்ல சென்றோம். கடல் காற்றும் சூரிய உதயமும் மனதுக்கு மிகவும் அமைதியாக இருந்தது."},
+
+  {"id": "te_sp_1", "lang": "te", "label": "sports", "text": "టీ20 వరల్డ్ కప్ సెమీఫైనల్ మ్యాచ్‌లో భారత జట్టు అద్భుత విజయం సాధించింది. కెప్టెన్ బ్యాటింగ్‌తో పాటు బౌలర్లు కీలక వికెట్లు పడగొట్టి అభిమానులను ఉత్సాహపరిచారు."},
+  {"id": "te_sp_2", "lang": "te", "label": "sports", "text": "బ్యాడ్మింటన్ టోర్నమెంట్‌లో తెలుగు క్రీడాకారిణి స్వర్ణపతకం గెలిచి దేశానికి గర్వకారణంగా నిలిచింది. కోచ్ ఆమె తర్ఫీదుపై ప్రశంసలు కురిపించారు."},
+
+  {"id": "te_po_1", "lang": "te", "label": "politics", "text": "శాసనసభ సమావేశాల్లో కొత్త బిల్లుపై అధికార మరియు ప్రతిపక్ష పార్టీల మధ్య తీవ్ర చర్చ జరిగింది. ముఖ్యమంత్రి సంక్షేమ పథకాలు మరియు బడ్జెట్ కేటాయింపులను వివరించారు."},
+  {"id": "te_po_2", "lang": "te", "label": "politics", "text": "ఎన్నికల సంఘం పోలింగ్ కేంద్రాల ఏర్పాట్లను పరిశీలించింది. ఓటర్లు అందరూ ఓటింగ్‌లో పాల్గొనాలని రాజకీయ పార్టీలు ప్రచారం చేస్తున్నాయి."},
+
+  {"id": "te_te_1", "lang": "te", "label": "technology", "text": "హైదరాబాద్‌లోని సాఫ్ట్‌వేర్ స్టార్టప్ కృత్రిమ మేధస్సు మరియు మెషిన్ లెర్నింగ్ సహాయంతో కొత్త యాప్‌ను అభివృద్ధి చేసింది. ఇది క్లౌడ్ డేటాబేస్‌పై అత్యంత వేగంగా పనిచేస్తుంది."},
+  {"id": "te_te_2", "lang": "te", "label": "technology", "text": "సైబర్ సెక్యూరిటీ నిపుణులు డేటా ఉల్లంఘనలను నివారించేందుకు ఆధునిక అల్గారిథమ్ మరియు ఎన్‌క్రిప్షన్ నెట్‌వర్క్‌లను వాడాలని సూచించారు."},
+
+  {"id": "te_bu_1", "lang": "te", "label": "business", "text": "త్రైమాసిక ఫలితాల్లో కంపెనీ ఆదాయం మరియు లాభం భారీగా పెరిగింది. ఈ నేపథ్యంలో స్టాక్ మార్కెట్‌లో షేర్లపై పెట్టుబడిదారులు ఆసక్తి చూపుతున్నారు."},
+  {"id": "te_bu_2", "lang": "te", "label": "business", "text": "ద్రవ్యోల్బణాన్ని అదుపు చేయడానికి ఆర్బీఐ వడ్డీ రేట్లను యథాతథంగా ఉంచింది. ఎగుమతి మరియు రిటెయిల్ వాణిజ్యం మెరుగ్గా ఉందని ఆర్థిక నిపుణులు పేర్కొన్నారు."},
+
+  {"id": "te_he_1", "lang": "te", "label": "health", "text": "ప్రభుత్వ ఆసుపత్రిలో గుండె మరియు మధుమేహ వ్యాధిగ్రస్తులకు ఉచిత వైద్య పరీక్షలు నిర్వహించారు. వైద్యులు రక్త పరీక్ష చేసి సరైన మందులు మరియు ఆహార నియమాలు సూచించారు."},
+  {"id": "te_he_2", "lang": "te", "label": "health", "text": "డెంగ్యూ మరియు మలేరియా లక్షణాలు కనిపిస్తే వెంటనే చికిత్స తీసుకోవాలని ఆరోగ్య శాఖ తెలిపింది. రోగనిరోధక శక్తి పెంచుకోవడానికి యోగా మరియు పోషకాహారం అవసరం."},
+
+  {"id": "te_ge_1", "lang": "te", "label": "general", "text": "ఈరోజు సాయంత్రం మా కుటుంబంతో కలిసి కొండపైకి విహారయాత్రకు వెళ్ళాము. పచ్చని చెట్లు, చల్లని గాలి మరియు పక్షుల కిలకిలరావాలు చాలా ఆనందాన్ని ఇచ్చాయి."},
+
+  {"id": "kn_sp_1", "lang": "kn", "label": "sports", "text": "ಬೆಂಗಳೂರಿನ ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ನಡೆದ ಐಪಿಎಲ್ ಪಂದ್ಯದಲ್ಲಿ ತಂಡವು ಅಂತಿಮ ಓವರ್‌ನಲ್ಲಿ ರೋಚಕ ಗೆಲುವು ಸಾಧಿಸಿತು. ಬ್ಯಾಟ್ಸ್‌ಮನ್ ಶತಕ ಹಾಗೂ ಬೌಲರ್‌ಗಳ ಪ್ರದರ್ಶನಕ್ಕೆ ಅಭಿಮಾನಿಗಳು ಮೆಚ್ಚುಗೆ ವ್ಯಕ್ತಪಡಿಸಿದರು."},
+  {"id": "kn_sp_2", "lang": "kn", "label": "sports", "text": "ರಾಷ್ಟ್ರೀಯ ಕ್ರೀಡಾಕೂಟದ ಈಜು ಸ್ಪರ್ಧೆಯಲ್ಲಿ ಕರ್ನಾಟಕದ ಆಟಗಾರ ಚಿನ್ನದ ಪದಕ ಗೆದ್ದು ಹೊಸ ದಾಖಲೆ ನಿರ್ಮಿಸಿದ್ದಾರೆ. ತರಬೇತುದಾರರು ಅವರ ಶ್ರಮವನ್ನು ಶ್ಲಾಘಿಸಿದರು."},
+
+  {"id": "kn_po_1", "lang": "kn", "label": "politics", "text": "ವಿಧಾನಸಭೆ ಅಧಿವೇಶನದಲ್ಲಿ ಹೊಸ ಮಸೂದೆ ಮತ್ತು ಬಜೆಟ್ ಕುರಿತು ಆಡಳಿತ ಹಾಗೂ ವಿರೋಧ ಪಕ್ಷಗಳ ನಡುವೆ ತೀವ್ರ ಚರ್ಚೆ ನಡೆಯಿತು. ಮುಖ್ಯಮಂತ್ರಿಗಳು ರಾಜ್ಯದ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳನ್ನು ವಿವರಿಸಿದರು."},
+  {"id": "kn_po_2", "lang": "kn", "label": "politics", "text": "ಚುನಾವಣಾ ಆಯೋಗವು ಮತದಾನದ ದಿನಾಂಕವನ್ನು ಪ್ರಕಟಿಸಿದೆ. ರಾಜಕೀಯ ಪಕ್ಷಗಳು ತಮ್ಮ ಪ್ರಣಾಳಿಕೆ ಬಿಡುಗಡೆ ಮಾಡಿ ಬಿರುಸಿನ ಪ್ರಚಾರ ನಡೆಸುತ್ತಿವೆ."},
+
+  {"id": "kn_te_1", "lang": "kn", "label": "technology", "text": "ಬೆಂಗಳೂರಿನ ಸ್ಟಾರ್ಟಪ್ ಸಂಸ್ಥೆಯು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಮತ್ತು ಯಂತ್ರ ಕಲಿಕೆ ತಂತ್ರಜ್ಞಾನ ಬಳಸಿ ನೂತನ ಮೊಬೈಲ್ ಆ್ಯಪ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದೆ. ಇದು ಕ್ಲೌಡ್ ಸರ್ವರ್ ಮೂಲಕ ವೇಗವಾಗಿ ಡೇಟಾ ವಿಶ್ಲೇಷಣೆ ಮಾಡುತ್ತದೆ."},
+  {"id": "kn_te_2", "lang": "kn", "label": "technology", "text": "ಸೈಬರ್ ಭದ್ರತಾ ತಜ್ಞರು ಡೇಟಾ ಉಲ್ಲಂಘನೆ ತಡೆಯಲು ಸಾಫ್ಟ್‌ವೇರ್ ನವೀಕರಣ ಮತ್ತು ಸುರಕ್ಷಿತ ನೆಟ್‌ವರ್ಕ್ ಬಳಸಲು ಸಲಹೆ ನೀಡಿದ್ದಾರೆ."},
+
+  {"id": "kn_bu_1", "lang": "kn", "label": "business", "text": "ತ್ರೈಮಾಸಿಕ ಫಲಿತಾಂಶದಲ್ಲಿ ಕಂಪನಿಯ ಆದಾಯ ಮತ್ತು ಲಾಭ ಗಣನೀಯವಾಗಿ ಏರಿಕೆಯಾಗಿದೆ. ಇದರಿಂದ ಷೇರು ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ಹೂಡಿಕೆದಾರರ ವಿಶ್ವಾಸ ಹೆಚ್ಚಾಗಿದೆ."},
+  {"id": "kn_bu_2", "lang": "kn", "label": "business", "text": "ಹಣದುಬ್ಬರ ನಿಯಂತ್ರಿಸಲು ಆರ್‌ಬಿಐ ಬಡ್ಡಿ ದರಗಳಲ್ಲಿ ಬದಲಾವಣೆ ಮಾಡಿಲ್ಲ. ಬ್ಯಾಂಕ್ ಸಾಲ ಮತ್ತು ವ್ಯಾಪಾರ ಚಟುವಟಿಕೆಗಳು ಸ್ಥಿರವಾಗಿರುವುದಾಗಿ ಆರ್ಥಿಕ ತಜ್ಞರು ತಿಳಿಸಿದ್ದಾರೆ."},
+
+  {"id": "kn_he_1", "lang": "kn", "label": "health", "text": "ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ಹೃದಯ ರೋಗ ಮತ್ತು ಮಧುಮೇಹ ರೋಗಿಗಳಿಗೆ ಉಚಿತ ಆರೋಗ್ಯ ತಪಾಸಣೆ ನಡೆಸಲಾಯಿತು. ವೈದ್ಯರು ರಕ್ತ ಪರೀಕ್ಷೆ ನಡೆಸಿ ಸೂಕ್ತ ಔಷಧ ಮತ್ತು ಪೋಷಣೆ ಸಲಹೆ ನೀಡಿದರು."},
+  {"id": "kn_he_2", "lang": "kn", "label": "health", "text": "ಡೆಂಗ್ಯೂ ಜ್ವರದ ಲಕ್ಷಣಗಳು ಕಂಡುಬಂದರೆ ತಕ್ಷಣ ಚಿಕಿತ್ಸೆ ಪಡೆಯುವಂತೆ ಆರೋಗ್ಯ ಇಲಾಖೆ ತಿಳಿಸಿದೆ. ಮಾನಸಿಕ ಆರೋಗ್ಯಕ್ಕಾಗಿ ಯೋಗ ಮತ್ತು ಧ್ಯಾನ ಉತ್ತಮ ಎಂದು ತಜ್ಞರು ಹೇಳಿದ್ದಾರೆ."},
+
+  {"id": "kn_ge_1", "lang": "kn", "label": "general", "text": "ಭಾನುವಾರ ಬೆಳಿಗ್ಗೆ ಕುಟುಂಬದವರೊಂದಿಗೆ ದೇವಸ್ಥಾನಕ್ಕೆ ಭೇಟಿ ನೀಡಿ, ಮನೆಗೆ ಬಂದು ಬಿಸಿ ಬಿಸಿ ಮಸಾಲೆ ದೋಸೆ ಮತ್ತು ಫಿಲ್ಟರ್ ಕಾಫಿ ಸೇವಿಸಿದೆವು."},
+
+  {"id": "ml_sp_1", "lang": "ml", "label": "sports", "text": "കൊച്ചി സ്റ്റേഡിയത്തിൽ നടന്ന ഫുട്ബോൾ മത്സരത്തിൽ കേരള ടീം അവസാന മിനിറ്റിൽ ഗോൾ നേടി വിജയിച്ചു. ക്യാപ്റ്റന്റെയും ഗോൾകീപ്പറുടെയും മികച്ച പ്രകടനത്തെ കോച്ച് അഭിനന്ദിച്ചു."},
+  {"id": "ml_sp_2", "lang": "ml", "label": "sports", "text": "ദേശീയ അത്‌ലറ്റിക്സ് ചാമ്പ്യൻഷിപ്പിൽ മലയാളി താരം ഓട്ടത്തിൽ സ്വർണ്ണ മെഡൽ സ്വന്തമാക്കി പുതിയ റെക്കോർഡ് കുറിച്ചു."},
+
+  {"id": "ml_po_1", "lang": "ml", "label": "politics", "text": "നിയമസഭയിൽ പുതിയ ബില്ലിനെച്ചൊല്ലി ഭരണപക്ഷവും പ്രതിപക്ഷവും തമ്മിൽ ശക്തമായ വാദപ്രതിവാദം നടന്നു. മുഖ്യമന്ത്രി ക്ഷേമ പദ്ധതികളും ബജറ്റ് വിഹിതവും വിശദീകരിച്ചു."},
+  {"id": "ml_po_2", "lang": "ml", "label": "politics", "text": "തിരഞ്ഞെടുപ്പ് കമ്മീഷൻ വോട്ടർ പട്ടിക പുതുക്കൽ ആരംഭിച്ചു. സഖ്യ കക്ഷികൾ പ്രകടനപത്രിക പുറത്തിറക്കി പ്രചാരണം ശക്തമാക്കിയിട്ടുണ്ട്."},
+
+  {"id": "ml_te_1", "lang": "ml", "label": "technology", "text": "തിരുവനന്തപുരത്തെ സ്റ്റാർട്ടപ്പ് കമ്പനി കൃത്രിമ ബുദ്ധിയും മെഷീൻ ലേണിംഗും ഉപയോഗിച്ച് പുതിയ സോഫ്റ്റ്‌വെയർ ആപ്പ് നിർമ്മിച്ചു. ഇത് ക്ലൗഡ് ഡാറ്റാബേസിൽ സുരക്ഷിതമായി പ്രവർത്തിക്കുന്നു."},
+  {"id": "ml_te_2", "lang": "ml", "label": "technology", "text": "സൈബർ സുരക്ഷാ വിദഗ്ദ്ധർ ഡേറ്റ ലംഘനം തടയുന്നതിനായി പുതിയ എൻക്രിപ്ഷൻ അൽഗോരിതങ്ങളും നെറ്റ്‌വർക്ക് സുരക്ഷയും നിർദ്ദേശിച്ചു."},
+
+  {"id": "ml_bu_1", "lang": "ml", "label": "business", "text": "ത്രൈമാസ ഫലങ്ങളിൽ കമ്പനിയുടെ വരുമാനവും ലാഭവും ഉയർന്നു. ഇതിനെത്തുടർന്ന് ഓഹരി വിപണിയിൽ നിക്ഷേപകരുടെ താൽപ്പര്യം വർദ്ധിച്ചു."},
+  {"id": "ml_bu_2", "lang": "ml", "label": "business", "text": "പണപ്പെരുപ്പം നിയന്ത്രിക്കാൻ ആർബിഐ പലിശ നിരക്ക് മാറ്റിയിട്ടില്ല. കയറ്റുമതി വ്യാപാരവും ചില്ലറ വിൽപ്പനയും മെച്ചപ്പെടുമെന്നാണ് സാമ്പത്തിക വിദഗ്ദ്ധരുടെ വിലയിരുത്തൽ."},
+
+  {"id": "ml_he_1", "lang": "ml", "label": "health", "text": "സർക്കാർ ആശുപത്രിയിൽ പ്രമേഹവും ഉയർന്ന രക്തസമ്മർദ്ദവുമുള്ള രോഗികൾക്ക് സൗജന്യ ചികിത്സാ ക്യാമ്പ് സംഘടിപ്പിച്ചു. ഡോക്ടർമാർ രക്ത പരിശോധന നടത്തി മരുന്നുകളും ഭക്ഷണക്രമവും നിർദ്ദേശിച്ചു."},
+  {"id": "ml_he_2", "lang": "ml", "label": "health", "text": "ഡെങ്കിപ്പനിയുടെ ലക്ഷണങ്ങൾ കണ്ടാൽ ഉടൻ വൈദ്യസഹായം തേടണമെന്ന് ആരോഗ്യവകുപ്പ് അറിയിച്ചു. മാനസികാരോഗ്യം മെച്ചപ്പെടുത്താൻ യോഗയും വ്യായാമവും സഹായിക്കും."},
+
+  {"id": "ml_ge_1", "lang": "ml", "label": "general", "text": "വൈകുന്നേരം മഴ പെയ്തപ്പോൾ ചൂടുള്ള കട്ടൻ ചായയും പഴംപൊരിയും കഴിച്ച് മുറ്റത്തിരുന്ന് പഴയ പാട്ടുകൾ കേട്ടത് വളരെ സന്തോഷം തന്നു."}
+]

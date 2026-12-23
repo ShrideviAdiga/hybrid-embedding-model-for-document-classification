@@ -1,0 +1,46 @@
+# ── Core app ──
+streamlit>=1.36
+pandas>=2.0
+scikit-learn>=1.3
+python-dotenv>=1.0
+altair>=5.0
+
+# ── File format extraction ──
+pypdf>=4.0
+python-docx>=1.1
+python-pptx>=0.6.23
+openpyxl>=3.1
+
+# ── Language detection (used as a secondary signal alongside the
+#    built-in Unicode script sniffer, which needs no dependency) ──
+langdetect>=1.0.9
+
+# ── Translation to English — used by the summarizer & chat engine so
+#    summaries/answers are always in English even without an LLM key,
+#    and by the optional zero-shot classifier. Needs internet at
+#    runtime but no API key. If this package or internet access is
+#    unavailable, the app falls back to the original document language
+#    instead of crashing. ──
+deep-translator>=1.11
+
+# ── Optional: only needed if you enable "Smart Mode" (zero-shot AI
+#    classification) in the sidebar ──
+# transformers>=4.40
+# torch>=2.2
+
+# ── Optional: only needed if you add an LLM key (Anthropic, OpenAI, or
+#    Grok/xAI) in .env for richer, conversational chat & summaries.
+#    Grok uses the same "openai" package, just pointed at a different
+#    server, so installing "openai" enables both OpenAI and Grok. ──
+# anthropic>=0.34
+# openai>=1.40
+
+# ── OCR: required for handwritten and scanned documents ──
+# Also required for scanned PDFs — the PDF extractor automatically
+# falls back to OCR page-by-page when no selectable text is found.
+# You also need a system Tesseract binary:
+#   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+#   macOS:   brew install tesseract
+#   Linux:   sudo apt install tesseract-ocr
+pytesseract>=0.3.10
+Pillow>=10.0
